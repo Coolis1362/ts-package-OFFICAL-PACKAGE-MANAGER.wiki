@@ -1,0 +1,3 @@
+# ts-package upgrade
+
+ts-package upgrade Is A command In ts-package Where It Installs The [`dev`](https://github.com/Coolis1362/ts-package-OFFICAL-PACKAGE-MANAGER-dev), [`beta`](https://github.com/Coolis1362/ts-package-OFFICAL-PACKAGE-MANAGER-beta), [`pre-stable`](https://github.com/Coolis1362/ts-package-OFFICAL-PACKAGE-MANAGER-pre-stable), and [`stable`](https://github.com/Coolis1362/ts-package-OFFICAL-PACKAGE-MANAGER) channel Of ts-package
